@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.2.0/LibreTV-Standalone-TV.apk",
-  "sha256": "100c3aafa2ab1b20e87dc953a45692fd90cc5fa662b14a8c015d64d7562e034f",
-  "sizeBytes": 238997,
-  "notes": "• 新增应用内 OTA 自动检测与一键更新\n• 新增云端片源与过滤规则热更新（无需重装 APK）\n• 优化设置面板，支持手动检查更新与同步云端配置"
+  "versionCode": 9,
+  "versionName": "2.2.1",
+  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.2.1/LibreTV-Standalone-TV.apk",
+  "sha256": "6309623459db31dca12dfced1a94a0a05d27ecb97f882aa0506314679269c69f",
+  "sizeBytes": 243093,
+  "notes": "• 详情页选集新增「↓ 最新优先 / ↑ 最旧优先」排序切换按钮\n• 长剧（>30集）新增 50 集分段快捷选集条，上千集动漫两步直达\n• 自动定位到上次观看集数所在分段\n• 海报区长按「↑」顺滑回筛选栏，下滑多排时按一次「返回」一键瞬间回到顶部筛选"
 }
