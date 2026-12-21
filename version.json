@@ -2,7 +2,7 @@
   "versionCode": 8,
   "versionName": "2.2.0",
   "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.2.0/LibreTV-Standalone-TV.apk",
-  "sha256": "f073f02d7caa5aa78a1d0de4214b67059a41e8174c98e6d21fad084fa2f62b4f",
+  "sha256": "f7b9cb0e40ef9ab69939c28b5b0139e745cd19b473982a012cd369f73958284d",
   "sizeBytes": 238997,
   "notes": "• 新增应用内 OTA 自动检测与一键更新\n• 新增云端片源与过滤规则热更新（无需重装 APK）\n• 优化设置面板，支持手动检查更新与同步云端配置"
 }
