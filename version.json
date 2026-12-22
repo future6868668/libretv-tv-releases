@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.4.0",
-  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.4.0/LibreTV-Standalone-TV.apk",
-  "sha256": "279acb32a57a041c4bb5180d37ad78de7fe430040a32343a108b9e9a219c1167",
-  "sizeBytes": 280035,
-  "notes": "• 全新品牌升级为 KTV，更换定制电视桌面图标、TV 横幅与首页 Logo\n• 新增实测高速 1080p 片源「量子资源」（共 17 个精选干净片源）\n• 包含 M3U8 自动去插播广告引擎与干净片源优先排序"
+  "versionCode": 13,
+  "versionName": "2.4.1",
+  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.4.1/LibreTV-Standalone-TV.apk",
+  "sha256": "3a1a20336f35a27e12e6b121f399bbc2b5693965714682f3b52fb32b957a93e3",
+  "sizeBytes": 284131,
+  "notes": "• 修复「短剧」「AI短剧」频道点击无响应：并行缓存片源分类、自动跳过空父分类并优先直连可用片源，秒出内容\\n• 彻底去重：首页海报网格与翻页按影片 ID + 规范化标题全局去重，不再出现同一部片并排重复\\n• 强化动漫区 AI 漫剧过滤：识别 2024+ 无评分无集数短片类与多季刷屏 AI 剧（如《全球试炼》多季等），同时保留全部正版国漫，并同步升级云端配置 v4"
 }
