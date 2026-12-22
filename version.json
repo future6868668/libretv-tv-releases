@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "2.2.1",
-  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.2.1/LibreTV-Standalone-TV.apk",
-  "sha256": "6309623459db31dca12dfced1a94a0a05d27ecb97f882aa0506314679269c69f",
-  "sizeBytes": 243093,
-  "notes": "• 详情页选集新增「↓ 最新优先 / ↑ 最旧优先」排序切换按钮\n• 长剧（>30集）新增 50 集分段快捷选集条，上千集动漫两步直达\n• 自动定位到上次观看集数所在分段\n• 海报区长按「↑」顺滑回筛选栏，下滑多排时按一次「返回」一键瞬间回到顶部筛选"
+  "versionCode": 10,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.3.0/LibreTV-Standalone-TV.apk",
+  "sha256": "1bef960b367c1a4572e083d220e3194ff63b781be133aea8b68b30d698d9e244",
+  "sizeBytes": 251285,
+  "notes": "• 首页新增「继续观看」快捷横排（带进度条，一键续播）\n• 新增追剧「收藏」功能（详情页一键收藏，首页顶栏直达）\n• 播放器内新增「选集」与「跳过片头 / 自动跳片头 90 秒」\n• 遥控器长按快进/快退渐进加速（15s→60s）+ 海报已看进度角标"
 }
