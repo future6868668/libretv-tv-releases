@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5.2",
-  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.5.2/LibreTV-Standalone-TV.apk",
-  "sha256": "2d0ba43517f00370354b74e49781a1f48fa016aa11523d3e925c977b28eccac9",
-  "sizeBytes": 288227,
-  "notes": "• 过滤豆瓣灰色空白海报条目\n• 分类净化：电影不再混入脱口秀/真人秀/摔角/纪录片/剧集等，被移出的内容仍在各自分类显示\n• 片源精确匹配：片名 + 年份 + 电影/剧集类型核对（如 Hope 不再混入同名综艺/其他片）\n• 动漫继续过滤 AI 漫剧\n• 继续观看 / 历史 / 收藏：长按确认键可删除单条\n• 界面与遥控器导航保持 v2.4.1 稳定版不变，历史与收藏完整保留"
+  "versionCode": 17,
+  "versionName": "2.5.3",
+  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.5.3/LibreTV-Standalone-TV.apk",
+  "sha256": "0a14b8a348b24c9edd47fd749410318c783951ae1a649536812183db6133a7fd",
+  "sizeBytes": 292323,
+  "notes": "• 修复：从「继续观看 / 历史」点进影片（如 HOPE）时跳到其他片源的问题，现在会自动选回上次观看的片源并接上进度\n• 观看记录新增保存片源影片 ID 和年份，旧记录（只有片源名和播放地址）也能正确锁回原片源\n• 播放器里切换「线路」后会立即记入历史，下次续播直接打开换好的线路\n• 上次的片源失效时，只回退到同一部片的其他可用片源，不会跳到别的影片\n• 界面与遥控器导航保持 v2.5.2 不变，历史与收藏完整保留"
 }
