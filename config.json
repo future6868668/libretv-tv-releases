@@ -1,5 +1,5 @@
 {
-  "configVersion": 2,
+  "configVersion": 3,
   "updatedAt": "2026-12-22",
   "sources": [
     {
@@ -81,6 +81,11 @@
       "id": "maotai",
       "name": "茅台资源",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod"
+    },
+    {
+      "id": "liangzi",
+      "name": "量子资源",
+      "api": "https://lzizy1.com/api.php/provide/vod"
     }
   ],
   "hotSearches": [
