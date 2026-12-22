@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "2.5.3",
-  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.5.3/LibreTV-Standalone-TV.apk",
-  "sha256": "0a14b8a348b24c9edd47fd749410318c783951ae1a649536812183db6133a7fd",
+  "versionCode": 18,
+  "versionName": "2.5.4",
+  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.5.4/LibreTV-Standalone-TV.apk",
+  "sha256": "1458d69cad30254a5a301cccadd2195681523a71f9da18b4b1f615727c7bbe05",
   "sizeBytes": 292323,
-  "notes": "• 修复：从「继续观看 / 历史」点进影片（如 HOPE）时跳到其他片源的问题，现在会自动选回上次观看的片源并接上进度\n• 观看记录新增保存片源影片 ID 和年份，旧记录（只有片源名和播放地址）也能正确锁回原片源\n• 播放器里切换「线路」后会立即记入历史，下次续播直接打开换好的线路\n• 上次的片源失效时，只回退到同一部片的其他可用片源，不会跳到别的影片\n• 界面与遥控器导航保持 v2.5.2 不变，历史与收藏完整保留"
+  "notes": "• 搜索结果自动按片名+年份合并去重，同一部片只显示一张海报并标注可用线路数，点进去直接聚合成多线路详情页并接上历史进度\n• 修复多集剧集切换线路后下一集回退旧源的问题，后台自动同步新线路完整选集\n• 修复切换线路过早写历史或切到失效线路覆盖旧历史的问题，改为新线路准备就绪后再保存\n• 修复播放器切线路后返回详情页未同步新片源、以及历史片源排在第 8 条之后被截断错位的问题"
 }
