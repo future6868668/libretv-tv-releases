@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "2.5.1",
-  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.5.1/LibreTV-Standalone-TV.apk",
-  "sha256": "f89bb55a1e993b6d7259cbd31c337f850327d9197e0058d87f0e5d97440a3686",
-  "sizeBytes": 284131,
-  "notes": "• 紧急回退至稳定版 v2.4.1（恢复全部遥控器按键与页面交互，历史与收藏完整保留）"
+  "versionCode": 16,
+  "versionName": "2.5.2",
+  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.5.2/LibreTV-Standalone-TV.apk",
+  "sha256": "2d0ba43517f00370354b74e49781a1f48fa016aa11523d3e925c977b28eccac9",
+  "sizeBytes": 288227,
+  "notes": "• 过滤豆瓣灰色空白海报条目\n• 分类净化：电影不再混入脱口秀/真人秀/摔角/纪录片/剧集等，被移出的内容仍在各自分类显示\n• 片源精确匹配：片名 + 年份 + 电影/剧集类型核对（如 Hope 不再混入同名综艺/其他片）\n• 动漫继续过滤 AI 漫剧\n• 继续观看 / 历史 / 收藏：长按确认键可删除单条\n• 界面与遥控器导航保持 v2.4.1 稳定版不变，历史与收藏完整保留"
 }
