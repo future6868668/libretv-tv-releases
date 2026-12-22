@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "2.5.0",
-  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.5.0/LibreTV-Standalone-TV.apk",
-  "sha256": "84ae7d6b156905ace6a4d0c1fc58d7f8c626a19eabe534e4e8d77fbc54fb10b9",
-  "sizeBytes": 296419,
-  "notes": "• 新「首页」：启动默认进入首页，继续观看 + 最新电影 / 最新剧集 / 最新动漫 / 热门综艺 横向推荐，每排「更多 ›」直达对应分类\\n• 长按确认键可删除单条：继续观看 / 历史 / 收藏 长按 OK 弹出确认框，只删选中的一条\\n• 播放器升级：记住倍速、自动跳片尾（关/90/120/150秒）、画面比例（适应屏幕 / 铺满去黑边 / 拉伸满屏）\\n• 分类净化：过滤豆瓣默认灰海报和无播放资源的占位条目；电影不再混入脱口秀、真人秀、摔角、漫才、演唱会、短片、纪录片和动画剧集；综艺剔除混入的剧集\\n• 片源匹配更精准：Hope 这类短英文片名必须完整匹配，电影年份相差超过 1 年或电影/剧集类型不符的片源不再混入"
+  "versionCode": 15,
+  "versionName": "2.5.1",
+  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.5.1/LibreTV-Standalone-TV.apk",
+  "sha256": "f89bb55a1e993b6d7259cbd31c337f850327d9197e0058d87f0e5d97440a3686",
+  "sizeBytes": 284131,
+  "notes": "• 紧急回退至稳定版 v2.4.1（恢复全部遥控器按键与页面交互，历史与收藏完整保留）"
 }
