@@ -1,16 +1,21 @@
 {
-  "configVersion": 1,
+  "configVersion": 2,
   "updatedAt": "2026-12-22",
   "sources": [
     {
-      "id": "maotai",
-      "name": "茅台资源",
-      "api": "https://caiji.maotaizy.cc/api.php/provide/vod"
+      "id": "mg",
+      "name": "MG资源",
+      "api": "https://caiji.mgzyapi.com/api.php/provide/vod"
     },
     {
-      "id": "ikun",
-      "name": "ikun资源",
-      "api": "https://ikunzyapi.com/api.php/provide/vod"
+      "id": "dazhong",
+      "name": "大众资源",
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod"
+    },
+    {
+      "id": "baiduyun",
+      "name": "百度云资源",
+      "api": "https://api.apibdzy.com/api.php/provide/vod"
     },
     {
       "id": "jinying",
@@ -23,29 +28,19 @@
       "api": "https://www.hongniuzy2.com/api.php/provide/vod"
     },
     {
+      "id": "muji",
+      "name": "母鸡资源",
+      "api": "https://mujiziyuan00.com/api.php/provide/vod"
+    },
+    {
       "id": "changzhang",
       "name": "厂长资源",
       "api": "https://api.changzhang.tv/api.php/provide/vod"
     },
     {
-      "id": "dazhong",
-      "name": "大众资源",
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod"
-    },
-    {
-      "id": "360",
-      "name": "360资源",
-      "api": "https://360zy.com/api.php/provide/vod"
-    },
-    {
-      "id": "modu",
-      "name": "魔都资源",
-      "api": "https://www.mdzyapi.com/api.php/provide/vod"
-    },
-    {
-      "id": "mg",
-      "name": "MG资源",
-      "api": "https://caiji.mgzyapi.com/api.php/provide/vod"
+      "id": "ruyi",
+      "name": "如意资源",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod"
     },
     {
       "id": "yinghua",
@@ -53,24 +48,24 @@
       "api": "https://yhzy.cc/api.php/provide/vod"
     },
     {
-      "id": "baiduyun",
-      "name": "百度云资源",
-      "api": "https://api.apibdzy.com/api.php/provide/vod"
-    },
-    {
-      "id": "muji",
-      "name": "母鸡资源",
-      "api": "https://mujiziyuan00.com/api.php/provide/vod"
-    },
-    {
       "id": "iqiyi",
       "name": "爱奇艺资源",
       "api": "https://iqiyizyapi.com/api.php/provide/vod"
     },
     {
-      "id": "ruyi",
-      "name": "如意资源",
-      "api": "https://cj.rycjapi.com/api.php/provide/vod"
+      "id": "modu",
+      "name": "魔都资源",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod"
+    },
+    {
+      "id": "360",
+      "name": "360资源",
+      "api": "https://360zy.com/api.php/provide/vod"
+    },
+    {
+      "id": "ikun",
+      "name": "ikun资源",
+      "api": "https://ikunzyapi.com/api.php/provide/vod"
     },
     {
       "id": "guangsu",
@@ -81,6 +76,11 @@
       "id": "jisu",
       "name": "极速资源",
       "api": "https://jszyapi.com/api.php/provide/vod"
+    },
+    {
+      "id": "maotai",
+      "name": "茅台资源",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod"
     }
   ],
   "hotSearches": [

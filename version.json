@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.3.0/LibreTV-Standalone-TV.apk",
-  "sha256": "1bef960b367c1a4572e083d220e3194ff63b781be133aea8b68b30d698d9e244",
-  "sizeBytes": 251285,
-  "notes": "• 首页新增「继续观看」快捷横排（带进度条，一键续播）\n• 新增追剧「收藏」功能（详情页一键收藏，首页顶栏直达）\n• 播放器内新增「选集」与「跳过片头 / 自动跳片头 90 秒」\n• 遥控器长按快进/快退渐进加速（15s→60s）+ 海报已看进度角标"
+  "versionCode": 11,
+  "versionName": "2.3.1",
+  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.3.1/LibreTV-Standalone-TV.apk",
+  "sha256": "5feeff0f680ddcc4add367046c46d2983e41e116df2746c19a56752e112cd6d6",
+  "sizeBytes": 259477,
+  "notes": "• 新增内置 M3U8 自动去插播广告过滤引擎（自动剔除中途/片头插播广告切片）\n• 实测全部 16 个片源并更新云端配置 v2，最干净高清片源默认优先播放\n• 设置面板与播放页新增「去插播广告：开/关」开关（默认开启）"
 }
