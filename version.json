@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "2.5.4",
-  "apkUrl": "https://github.com/future6868668/libretv-tv-releases/releases/download/v2.5.4/LibreTV-Standalone-TV.apk",
-  "sha256": "1458d69cad30254a5a301cccadd2195681523a71f9da18b4b1f615727c7bbe05",
-  "sizeBytes": 292323,
-  "notes": "• 搜索结果自动按片名+年份合并去重，同一部片只显示一张海报并标注可用线路数，点进去直接聚合成多线路详情页并接上历史进度\n• 修复多集剧集切换线路后下一集回退旧源的问题，后台自动同步新线路完整选集\n• 修复切换线路过早写历史或切到失效线路覆盖旧历史的问题，改为新线路准备就绪后再保存\n• 修复播放器切线路后返回详情页未同步新片源、以及历史片源排在第 8 条之后被截断错位的问题"
+  "versionCode": 19,
+  "versionName": "2.5.5",
+  "apkUrl": "https://raw.githubusercontent.com/future6868668/libretv-tv-releases/main/apk/v2.5.5/LibreTV-Standalone-TV.apk",
+  "sha256": "34a4d69f8bcfca76817a1bb31169bad0cac47d73f1e1b50b42e7f17994fa268f",
+  "sizeBytes": 300516,
+  "notes": "• 播放更流畅：视频片段改为 6 段同时下载，并提前缓存约 1～2 分钟内容，好片源下载速度提升 7～8 倍\n• 跳进度更快：跳到后面会立刻从新位置开始下载\n• 注意：这一版换了签名，旧版无法直接升级，需先卸载旧版再安装（观看记录会清空，只需一次）"
 }
